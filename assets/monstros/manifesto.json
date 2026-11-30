@@ -25,6 +25,30 @@
       ]
     }
   },
+  "acenare": {
+    "linha": "agua-terra",
+    "estagio": 2,
+    "batalha": "assets/monstros/acenare/batalha.png",
+    "mapa": "assets/monstros/acenare/mapa.png",
+    "mapaHd": "assets/monstros/acenare/mapa-hd.png",
+    "silhueta": "assets/monstros/acenare/silhueta.png",
+    "tamanho_batalha": [
+      371,
+      512
+    ]
+  },
+  "acenito": {
+    "linha": "agua-terra",
+    "estagio": 1,
+    "batalha": "assets/monstros/acenito/batalha.png",
+    "mapa": "assets/monstros/acenito/mapa.png",
+    "mapaHd": "assets/monstros/acenito/mapa-hd.png",
+    "silhueta": "assets/monstros/acenito/silhueta.png",
+    "tamanho_batalha": [
+      605,
+      484
+    ]
+  },
   "anelvo": {
     "linha": "inicial-agua",
     "estagio": 2,
@@ -155,6 +179,18 @@
       ]
     }
   },
+  "bilraia": {
+    "linha": "lider-agua-eletrico",
+    "estagio": 3,
+    "batalha": "assets/monstros/bilraia/batalha.png",
+    "mapa": "assets/monstros/bilraia/mapa.png",
+    "mapaHd": "assets/monstros/bilraia/mapa-hd.png",
+    "silhueta": "assets/monstros/bilraia/silhueta.png",
+    "tamanho_batalha": [
+      958,
+      512
+    ]
+  },
   "bocanoite": {
     "linha": "voador-sombrio",
     "estagio": 1,
@@ -208,6 +244,18 @@
       ]
     },
     "voa": true
+  },
+  "brandimare": {
+    "linha": "agua-terra",
+    "estagio": 3,
+    "batalha": "assets/monstros/brandimare/batalha.png",
+    "mapa": "assets/monstros/brandimare/mapa.png",
+    "mapaHd": "assets/monstros/brandimare/mapa-hd.png",
+    "silhueta": "assets/monstros/brandimare/silhueta.png",
+    "tamanho_batalha": [
+      445,
+      512
+    ]
   },
   "cabrasa": {
     "linha": "inicial-fogo",
@@ -272,6 +320,30 @@
         "assets/monstros/camabroto/passada-lado-1.png"
       ]
     }
+  },
+  "cascorrecife": {
+    "linha": "especial-baia",
+    "estagio": 3,
+    "batalha": "assets/monstros/cascorrecife/batalha.png",
+    "mapa": "assets/monstros/cascorrecife/mapa.png",
+    "mapaHd": "assets/monstros/cascorrecife/mapa-hd.png",
+    "silhueta": "assets/monstros/cascorrecife/silhueta.png",
+    "tamanho_batalha": [
+      814,
+      512
+    ]
+  },
+  "cerafranja": {
+    "linha": "veneno-agua",
+    "estagio": 2,
+    "batalha": "assets/monstros/cerafranja/batalha.png",
+    "mapa": "assets/monstros/cerafranja/mapa.png",
+    "mapaHd": "assets/monstros/cerafranja/mapa-hd.png",
+    "silhueta": "assets/monstros/cerafranja/silhueta.png",
+    "tamanho_batalha": [
+      508,
+      512
+    ]
   },
   "chutanil": {
     "linha": "lider-voador-lutador",
@@ -375,6 +447,30 @@
       ]
     }
   },
+  "enxameiro": {
+    "linha": "inseto-veneno",
+    "estagio": 3,
+    "batalha": "assets/monstros/enxameiro/batalha.png",
+    "mapa": "assets/monstros/enxameiro/mapa.png",
+    "mapaHd": "assets/monstros/enxameiro/mapa-hd.png",
+    "silhueta": "assets/monstros/enxameiro/silhueta.png",
+    "tamanho_batalha": [
+      386,
+      512
+    ]
+  },
+  "espinhassal": {
+    "linha": "lider-veneno-pedra",
+    "estagio": 3,
+    "batalha": "assets/monstros/espinhassal/batalha.png",
+    "mapa": "assets/monstros/espinhassal/mapa.png",
+    "mapaHd": "assets/monstros/espinhassal/mapa-hd.png",
+    "silhueta": "assets/monstros/espinhassal/silhueta.png",
+    "tamanho_batalha": [
+      804,
+      512
+    ]
+  },
   "fagulho": {
     "linha": "inicial-fogo",
     "estagio": 1,
@@ -410,6 +506,18 @@
     "silhueta": "assets/monstros/fanumbra/silhueta.png",
     "tamanho_batalha": [
       389,
+      512
+    ]
+  },
+  "fendilho": {
+    "linha": "sombrio-agua",
+    "estagio": 1,
+    "batalha": "assets/monstros/fendilho/batalha.png",
+    "mapa": "assets/monstros/fendilho/mapa.png",
+    "mapaHd": "assets/monstros/fendilho/mapa-hd.png",
+    "silhueta": "assets/monstros/fendilho/silhueta.png",
+    "tamanho_batalha": [
+      397,
       512
     ]
   },
@@ -530,6 +638,18 @@
       ]
     }
   },
+  "garganturna": {
+    "linha": "sombrio-agua",
+    "estagio": 3,
+    "batalha": "assets/monstros/garganturna/batalha.png",
+    "mapa": "assets/monstros/garganturna/mapa.png",
+    "mapaHd": "assets/monstros/garganturna/mapa-hd.png",
+    "silhueta": "assets/monstros/garganturna/silhueta.png",
+    "tamanho_batalha": [
+      431,
+      512
+    ]
+  },
   "gemaclava": {
     "linha": "pedra",
     "estagio": 2,
@@ -618,6 +738,18 @@
       512
     ]
   },
+  "iscafundo": {
+    "linha": "lider-sombrio-fogo",
+    "estagio": 3,
+    "batalha": "assets/monstros/iscafundo/batalha.png",
+    "mapa": "assets/monstros/iscafundo/mapa.png",
+    "mapaHd": "assets/monstros/iscafundo/mapa-hd.png",
+    "silhueta": "assets/monstros/iscafundo/silhueta.png",
+    "tamanho_batalha": [
+      903,
+      512
+    ]
+  },
   "krakanfora": {
     "linha": "inicial-agua",
     "estagio": 3,
@@ -639,6 +771,18 @@
     "silhueta": "assets/monstros/lacavulto/silhueta.png",
     "tamanho_batalha": [
       350,
+      512
+    ]
+  },
+  "lamarao": {
+    "linha": "normal-terra",
+    "estagio": 3,
+    "batalha": "assets/monstros/lamarao/batalha.png",
+    "mapa": "assets/monstros/lamarao/mapa.png",
+    "mapaHd": "assets/monstros/lamarao/mapa-hd.png",
+    "silhueta": "assets/monstros/lamarao/silhueta.png",
+    "tamanho_batalha": [
+      370,
       512
     ]
   },
@@ -746,6 +890,54 @@
       ]
     }
   },
+  "lesmola": {
+    "linha": "veneno-agua",
+    "estagio": 1,
+    "batalha": "assets/monstros/lesmola/batalha.png",
+    "mapa": "assets/monstros/lesmola/mapa.png",
+    "mapaHd": "assets/monstros/lesmola/mapa-hd.png",
+    "silhueta": "assets/monstros/lesmola/silhueta.png",
+    "tamanho_batalha": [
+      526,
+      398
+    ]
+  },
+  "lodito": {
+    "linha": "normal-terra",
+    "estagio": 1,
+    "batalha": "assets/monstros/lodito/batalha.png",
+    "mapa": "assets/monstros/lodito/mapa.png",
+    "mapaHd": "assets/monstros/lodito/mapa-hd.png",
+    "silhueta": "assets/monstros/lodito/silhueta.png",
+    "tamanho_batalha": [
+      736,
+      386
+    ]
+  },
+  "madrepedra": {
+    "linha": "pedra-agua",
+    "estagio": 3,
+    "batalha": "assets/monstros/madrepedra/batalha.png",
+    "mapa": "assets/monstros/madrepedra/mapa.png",
+    "mapaHd": "assets/monstros/madrepedra/mapa-hd.png",
+    "silhueta": "assets/monstros/madrepedra/silhueta.png",
+    "tamanho_batalha": [
+      363,
+      512
+    ]
+  },
+  "mangalho": {
+    "linha": "planta-terra",
+    "estagio": 1,
+    "batalha": "assets/monstros/mangalho/batalha.png",
+    "mapa": "assets/monstros/mangalho/mapa.png",
+    "mapaHd": "assets/monstros/mangalho/mapa-hd.png",
+    "silhueta": "assets/monstros/mangalho/silhueta.png",
+    "tamanho_batalha": [
+      349,
+      512
+    ]
+  },
   "marmolote": {
     "linha": "agua",
     "estagio": 1,
@@ -798,6 +990,18 @@
       ]
     }
   },
+  "maruico": {
+    "linha": "inseto-veneno",
+    "estagio": 1,
+    "batalha": "assets/monstros/maruico/batalha.png",
+    "mapa": "assets/monstros/maruico/mapa.png",
+    "mapaHd": "assets/monstros/maruico/mapa-hd.png",
+    "silhueta": "assets/monstros/maruico/silhueta.png",
+    "tamanho_batalha": [
+      499,
+      512
+    ]
+  },
   "mashravolt": {
     "linha": "eletrico-inseto",
     "estagio": 3,
@@ -845,6 +1049,30 @@
       512
     ],
     "mapaHd": "assets/monstros/megalitolim/mapa-hd.png"
+  },
+  "molamanta": {
+    "linha": "veneno-agua",
+    "estagio": 3,
+    "batalha": "assets/monstros/molamanta/batalha.png",
+    "mapa": "assets/monstros/molamanta/mapa.png",
+    "mapaHd": "assets/monstros/molamanta/mapa-hd.png",
+    "silhueta": "assets/monstros/molamanta/silhueta.png",
+    "tamanho_batalha": [
+      473,
+      512
+    ]
+  },
+  "morenoite": {
+    "linha": "sombrio-agua",
+    "estagio": 2,
+    "batalha": "assets/monstros/morenoite/batalha.png",
+    "mapa": "assets/monstros/morenoite/mapa.png",
+    "mapaHd": "assets/monstros/morenoite/mapa-hd.png",
+    "silhueta": "assets/monstros/morenoite/silhueta.png",
+    "tamanho_batalha": [
+      403,
+      512
+    ]
   },
   "murolim": {
     "linha": "pedra-terra",
@@ -897,6 +1125,18 @@
         "assets/monstros/musguelo/passada-lado-1.png"
       ]
     }
+  },
+  "nacarola": {
+    "linha": "pedra-agua",
+    "estagio": 2,
+    "batalha": "assets/monstros/nacarola/batalha.png",
+    "mapa": "assets/monstros/nacarola/mapa.png",
+    "mapaHd": "assets/monstros/nacarola/mapa-hd.png",
+    "silhueta": "assets/monstros/nacarola/silhueta.png",
+    "tamanho_batalha": [
+      481,
+      512
+    ]
   },
   "obsidente": {
     "linha": "lider-pedra-terra",
@@ -962,6 +1202,30 @@
       ]
     }
   },
+  "ostrico": {
+    "linha": "pedra-agua",
+    "estagio": 1,
+    "batalha": "assets/monstros/ostrico/batalha.png",
+    "mapa": "assets/monstros/ostrico/mapa.png",
+    "mapaHd": "assets/monstros/ostrico/mapa-hd.png",
+    "silhueta": "assets/monstros/ostrico/silhueta.png",
+    "tamanho_batalha": [
+      526,
+      500
+    ]
+  },
+  "palafito": {
+    "linha": "planta-terra",
+    "estagio": 2,
+    "batalha": "assets/monstros/palafito/batalha.png",
+    "mapa": "assets/monstros/palafito/mapa.png",
+    "mapaHd": "assets/monstros/palafito/mapa-hd.png",
+    "silhueta": "assets/monstros/palafito/silhueta.png",
+    "tamanho_batalha": [
+      384,
+      512
+    ]
+  },
   "peconhaca": {
     "linha": "veneno-sombrio",
     "estagio": 2,
@@ -1014,6 +1278,18 @@
       ]
     }
   },
+  "pernalgo": {
+    "linha": "voador-agua",
+    "estagio": 2,
+    "batalha": "assets/monstros/pernalgo/batalha.png",
+    "mapa": "assets/monstros/pernalgo/mapa.png",
+    "mapaHd": "assets/monstros/pernalgo/mapa-hd.png",
+    "silhueta": "assets/monstros/pernalgo/silhueta.png",
+    "tamanho_batalha": [
+      310,
+      512
+    ]
+  },
   "pestibico": {
     "linha": "veneno",
     "estagio": 3,
@@ -1025,6 +1301,18 @@
       512
     ],
     "mapaHd": "assets/monstros/pestibico/mapa-hd.png"
+  },
+  "picadilho": {
+    "linha": "inseto-veneno",
+    "estagio": 2,
+    "batalha": "assets/monstros/picadilho/batalha.png",
+    "mapa": "assets/monstros/picadilho/mapa.png",
+    "mapaHd": "assets/monstros/picadilho/mapa-hd.png",
+    "silhueta": "assets/monstros/picadilho/silhueta.png",
+    "tamanho_batalha": [
+      416,
+      512
+    ]
   },
   "pincatrom": {
     "linha": "eletrico-inseto",
@@ -1143,6 +1431,30 @@
       ]
     }
   },
+  "rizomastro": {
+    "linha": "planta-terra",
+    "estagio": 3,
+    "batalha": "assets/monstros/rizomastro/batalha.png",
+    "mapa": "assets/monstros/rizomastro/mapa.png",
+    "mapaHd": "assets/monstros/rizomastro/mapa-hd.png",
+    "silhueta": "assets/monstros/rizomastro/silhueta.png",
+    "tamanho_batalha": [
+      385,
+      512
+    ]
+  },
+  "rosalgo": {
+    "linha": "voador-agua",
+    "estagio": 1,
+    "batalha": "assets/monstros/rosalgo/batalha.png",
+    "mapa": "assets/monstros/rosalgo/mapa.png",
+    "mapaHd": "assets/monstros/rosalgo/mapa-hd.png",
+    "silhueta": "assets/monstros/rosalgo/silhueta.png",
+    "tamanho_batalha": [
+      271,
+      512
+    ]
+  },
   "rubicanhao": {
     "linha": "fogo-inseto",
     "estagio": 3,
@@ -1152,6 +1464,30 @@
     "silhueta": "assets/monstros/rubicanhao/silhueta.png",
     "tamanho_batalha": [
       482,
+      512
+    ]
+  },
+  "salmirante": {
+    "linha": "voador-agua",
+    "estagio": 3,
+    "batalha": "assets/monstros/salmirante/batalha.png",
+    "mapa": "assets/monstros/salmirante/mapa.png",
+    "mapaHd": "assets/monstros/salmirante/mapa-hd.png",
+    "silhueta": "assets/monstros/salmirante/silhueta.png",
+    "tamanho_batalha": [
+      381,
+      512
+    ]
+  },
+  "saltalodo": {
+    "linha": "normal-terra",
+    "estagio": 2,
+    "batalha": "assets/monstros/saltalodo/batalha.png",
+    "mapa": "assets/monstros/saltalodo/mapa.png",
+    "mapaHd": "assets/monstros/saltalodo/mapa-hd.png",
+    "silhueta": "assets/monstros/saltalodo/silhueta.png",
+    "tamanho_batalha": [
+      478,
       512
     ]
   },
