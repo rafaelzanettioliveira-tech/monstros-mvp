@@ -33,7 +33,7 @@
     "mapaHd": "assets/monstros/acenare/mapa-hd.png",
     "silhueta": "assets/monstros/acenare/silhueta.png",
     "tamanho_batalha": [
-      371,
+      501,
       512
     ]
   },
@@ -45,8 +45,8 @@
     "mapaHd": "assets/monstros/acenito/mapa-hd.png",
     "silhueta": "assets/monstros/acenito/silhueta.png",
     "tamanho_batalha": [
-      605,
-      484
+      474,
+      512
     ]
   },
   "anelvo": {
@@ -187,7 +187,7 @@
     "mapaHd": "assets/monstros/bilraia/mapa-hd.png",
     "silhueta": "assets/monstros/bilraia/silhueta.png",
     "tamanho_batalha": [
-      958,
+      1004,
       512
     ]
   },
@@ -253,7 +253,7 @@
     "mapaHd": "assets/monstros/brandimare/mapa-hd.png",
     "silhueta": "assets/monstros/brandimare/silhueta.png",
     "tamanho_batalha": [
-      445,
+      402,
       512
     ]
   },
@@ -329,7 +329,7 @@
     "mapaHd": "assets/monstros/cascorrecife/mapa-hd.png",
     "silhueta": "assets/monstros/cascorrecife/silhueta.png",
     "tamanho_batalha": [
-      814,
+      835,
       512
     ]
   },
@@ -341,7 +341,7 @@
     "mapaHd": "assets/monstros/cerafranja/mapa-hd.png",
     "silhueta": "assets/monstros/cerafranja/silhueta.png",
     "tamanho_batalha": [
-      508,
+      379,
       512
     ]
   },
@@ -455,7 +455,7 @@
     "mapaHd": "assets/monstros/enxameiro/mapa-hd.png",
     "silhueta": "assets/monstros/enxameiro/silhueta.png",
     "tamanho_batalha": [
-      386,
+      378,
       512
     ]
   },
@@ -467,7 +467,7 @@
     "mapaHd": "assets/monstros/espinhassal/mapa-hd.png",
     "silhueta": "assets/monstros/espinhassal/silhueta.png",
     "tamanho_batalha": [
-      804,
+      711,
       512
     ]
   },
@@ -517,7 +517,7 @@
     "mapaHd": "assets/monstros/fendilho/mapa-hd.png",
     "silhueta": "assets/monstros/fendilho/silhueta.png",
     "tamanho_batalha": [
-      397,
+      500,
       512
     ]
   },
@@ -646,7 +646,7 @@
     "mapaHd": "assets/monstros/garganturna/mapa-hd.png",
     "silhueta": "assets/monstros/garganturna/silhueta.png",
     "tamanho_batalha": [
-      431,
+      381,
       512
     ]
   },
@@ -746,7 +746,7 @@
     "mapaHd": "assets/monstros/iscafundo/mapa-hd.png",
     "silhueta": "assets/monstros/iscafundo/silhueta.png",
     "tamanho_batalha": [
-      903,
+      842,
       512
     ]
   },
@@ -782,7 +782,7 @@
     "mapaHd": "assets/monstros/lamarao/mapa-hd.png",
     "silhueta": "assets/monstros/lamarao/silhueta.png",
     "tamanho_batalha": [
-      370,
+      440,
       512
     ]
   },
@@ -898,8 +898,8 @@
     "mapaHd": "assets/monstros/lesmola/mapa-hd.png",
     "silhueta": "assets/monstros/lesmola/silhueta.png",
     "tamanho_batalha": [
-      526,
-      398
+      665,
+      502
     ]
   },
   "lodito": {
@@ -910,8 +910,8 @@
     "mapaHd": "assets/monstros/lodito/mapa-hd.png",
     "silhueta": "assets/monstros/lodito/silhueta.png",
     "tamanho_batalha": [
-      736,
-      386
+      712,
+      426
     ]
   },
   "madrepedra": {
@@ -922,7 +922,7 @@
     "mapaHd": "assets/monstros/madrepedra/mapa-hd.png",
     "silhueta": "assets/monstros/madrepedra/silhueta.png",
     "tamanho_batalha": [
-      363,
+      376,
       512
     ]
   },
@@ -934,7 +934,7 @@
     "mapaHd": "assets/monstros/mangalho/mapa-hd.png",
     "silhueta": "assets/monstros/mangalho/silhueta.png",
     "tamanho_batalha": [
-      349,
+      319,
       512
     ]
   },
@@ -998,8 +998,8 @@
     "mapaHd": "assets/monstros/maruico/mapa-hd.png",
     "silhueta": "assets/monstros/maruico/silhueta.png",
     "tamanho_batalha": [
-      499,
-      512
+      429,
+      511
     ]
   },
   "mashravolt": {
@@ -1058,7 +1058,7 @@
     "mapaHd": "assets/monstros/molamanta/mapa-hd.png",
     "silhueta": "assets/monstros/molamanta/silhueta.png",
     "tamanho_batalha": [
-      473,
+      380,
       512
     ]
   },
@@ -1070,7 +1070,7 @@
     "mapaHd": "assets/monstros/morenoite/mapa-hd.png",
     "silhueta": "assets/monstros/morenoite/silhueta.png",
     "tamanho_batalha": [
-      403,
+      444,
       512
     ]
   },
@@ -1134,7 +1134,7 @@
     "mapaHd": "assets/monstros/nacarola/mapa-hd.png",
     "silhueta": "assets/monstros/nacarola/silhueta.png",
     "tamanho_batalha": [
-      481,
+      472,
       512
     ]
   },
@@ -1210,8 +1210,8 @@
     "mapaHd": "assets/monstros/ostrico/mapa-hd.png",
     "silhueta": "assets/monstros/ostrico/silhueta.png",
     "tamanho_batalha": [
-      526,
-      500
+      635,
+      488
     ]
   },
   "palafito": {
@@ -1222,7 +1222,7 @@
     "mapaHd": "assets/monstros/palafito/mapa-hd.png",
     "silhueta": "assets/monstros/palafito/silhueta.png",
     "tamanho_batalha": [
-      384,
+      393,
       512
     ]
   },
@@ -1286,7 +1286,7 @@
     "mapaHd": "assets/monstros/pernalgo/mapa-hd.png",
     "silhueta": "assets/monstros/pernalgo/silhueta.png",
     "tamanho_batalha": [
-      310,
+      349,
       512
     ]
   },
@@ -1310,7 +1310,7 @@
     "mapaHd": "assets/monstros/picadilho/mapa-hd.png",
     "silhueta": "assets/monstros/picadilho/silhueta.png",
     "tamanho_batalha": [
-      416,
+      385,
       512
     ]
   },
@@ -1439,7 +1439,7 @@
     "mapaHd": "assets/monstros/rizomastro/mapa-hd.png",
     "silhueta": "assets/monstros/rizomastro/silhueta.png",
     "tamanho_batalha": [
-      385,
+      433,
       512
     ]
   },
@@ -1451,7 +1451,7 @@
     "mapaHd": "assets/monstros/rosalgo/mapa-hd.png",
     "silhueta": "assets/monstros/rosalgo/silhueta.png",
     "tamanho_batalha": [
-      271,
+      321,
       512
     ]
   },
@@ -1475,7 +1475,7 @@
     "mapaHd": "assets/monstros/salmirante/mapa-hd.png",
     "silhueta": "assets/monstros/salmirante/silhueta.png",
     "tamanho_batalha": [
-      381,
+      413,
       512
     ]
   },
@@ -1487,7 +1487,7 @@
     "mapaHd": "assets/monstros/saltalodo/mapa-hd.png",
     "silhueta": "assets/monstros/saltalodo/silhueta.png",
     "tamanho_batalha": [
-      478,
+      444,
       512
     ]
   },
